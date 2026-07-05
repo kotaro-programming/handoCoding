@@ -8,6 +8,17 @@ const config: Config = {
   ],
   theme: {
     extend: {
+      fontFamily: {
+        sans: [
+          "var(--font-inter)",
+          "var(--font-noto-sans-jp)",
+          "Helvetica",
+          "Arial",
+          "Hiragino Kaku Gothic ProN",
+          "Yu Gothic",
+          "sans-serif",
+        ],
+      },
       colors: {
         ink: "#17211f",
         moss: "#52685d",

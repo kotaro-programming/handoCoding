@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { BrandLogo } from "@/components/BrandLogo";
 import { navigation } from "@/lib/content";
 
 export function SiteFooter() {
@@ -6,7 +7,7 @@ export function SiteFooter() {
     <footer className="border-t border-ink/10 bg-white">
       <div className="mx-auto grid max-w-6xl gap-8 px-5 py-10 md:grid-cols-[1fr_auto]">
         <div>
-          <p className="text-lg font-semibold text-ink">LumaWorks株式会社</p>
+          <BrandLogo />
           <p className="mt-3 max-w-xl text-sm leading-7 text-ink/65">
             成長企業の人材育成と組織開発を、社員体験の設計から支援します。
           </p>

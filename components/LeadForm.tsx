@@ -69,7 +69,7 @@ export function LeadForm({ formType, seminarId, seminarTitle }: LeadFormProps) {
   }
 
   return (
-    <form onSubmit={handleSubmit} className="grid gap-5 rounded-md border border-ink/10 bg-white p-5 shadow-soft sm:p-7">
+    <form onSubmit={handleSubmit} className="grid gap-5 rounded-md bg-white p-5 text-ink shadow-[0_26px_70px_rgba(0,0,0,0.28)] sm:p-7">
       <div className="grid gap-5 md:grid-cols-2">
         <Field label="氏名" name="name" required />
         <Field label="会社名" name="company" required />
@@ -93,7 +93,7 @@ export function LeadForm({ formType, seminarId, seminarTitle }: LeadFormProps) {
             <legend className="text-sm font-semibold text-ink">興味のあるサービス</legend>
             <div className="mt-3 grid gap-3 sm:grid-cols-2">
               {serviceOptions.map((service) => (
-                <label key={service} className="flex items-center gap-3 rounded-md border border-ink/10 px-3 py-3 text-sm text-ink/75">
+                <label key={service} className="flex items-center gap-3 rounded-md border border-ink/14 px-3 py-3 text-sm text-ink/75 transition hover:border-clay">
                   <input name="interestedServices" value={service} type="checkbox" className="h-4 w-4 accent-clay" />
                   {service}
                 </label>
@@ -106,7 +106,7 @@ export function LeadForm({ formType, seminarId, seminarTitle }: LeadFormProps) {
       )}
 
       {formType === "seminar" && (
-        <div className="rounded-md bg-sage/55 px-4 py-3 text-sm font-medium text-ink/75">
+        <div className="rounded-md border border-ink/12 bg-ink px-4 py-3 text-sm font-medium text-white">
           申込セミナー: {seminarTitle}
         </div>
       )}
@@ -115,7 +115,7 @@ export function LeadForm({ formType, seminarId, seminarTitle }: LeadFormProps) {
       <button
         type="submit"
         disabled={isSubmitting}
-        className="h-12 rounded-md bg-ink px-5 font-semibold text-white transition hover:bg-moss disabled:cursor-not-allowed disabled:opacity-60"
+        className="h-12 rounded-md bg-ink px-5 font-semibold text-white transition hover:bg-clay disabled:cursor-not-allowed disabled:opacity-60"
       >
         {isSubmitting ? "送信中" : buttonLabel}
       </button>

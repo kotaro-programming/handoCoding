@@ -69,16 +69,19 @@ export const featureCards = [
   {
     icon: Sparkles,
     title: "社員体験から設計",
+    shortText: "接点をつなぎ、学びを体験にする。",
     text: "研修単体ではなく、受講前後の接点、現場実践、対話の機会まで含めて支援します。",
   },
   {
     icon: UsersRound,
     title: "現場に残る育成",
+    shortText: "人事と現場が同じ言葉で動く。",
     text: "管理職と人事が同じ言葉で育成を語れるように、実践しやすい型を整えます。",
   },
   {
     icon: Building2,
     title: "成長企業に特化",
+    shortText: "拡大期の組織に育成の骨格を作る。",
     text: "100〜1000名規模の組織で起きやすい、育成の属人化と定着課題に向き合います。",
   },
 ];
