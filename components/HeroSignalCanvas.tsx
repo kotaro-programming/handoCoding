@@ -117,7 +117,7 @@ export function HeroSignalCanvas() {
       gradient.addColorStop(0, "rgba(220, 231, 223, 0.24)");
       gradient.addColorStop(0.32, "rgba(199, 107, 76, 0.12)");
       gradient.addColorStop(0.62, "rgba(82, 104, 93, 0.1)");
-      gradient.addColorStop(1, "rgba(23, 33, 31, 0)");
+      gradient.addColorStop(1, "rgba(11, 11, 13, 0)");
       context2d.fillStyle = gradient;
       context2d.fillRect(0, 0, width, height);
 

@@ -13,7 +13,7 @@ export default function HomePage() {
     <>
       <section className="relative min-h-[calc(100vh-65px)] overflow-hidden bg-ink text-white">
         <HeroSignalCanvas />
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_45%,rgba(23,33,31,0.18),rgba(23,33,31,0.72)_48%,rgba(23,33,31,0.95)_100%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_45%,rgba(11,11,13,0.18),rgba(11,11,13,0.72)_48%,rgba(11,11,13,0.95)_100%)]" />
         <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-ink to-transparent" />
 
         <div className="relative z-10 mx-auto flex min-h-[calc(100vh-65px)] max-w-6xl items-center px-5 py-16">

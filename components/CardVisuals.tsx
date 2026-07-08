@@ -31,7 +31,7 @@ export function ServiceVisual({ index }: ServiceVisualProps) {
   if (index === 1) {
     return (
       <div className="relative h-64 overflow-hidden bg-white text-ink">
-        <div className="absolute inset-0 [background-image:linear-gradient(#17211f_1px,transparent_1px),linear-gradient(90deg,#17211f_1px,transparent_1px)] [background-size:32px_32px] opacity-20" />
+        <div className="absolute inset-0 [background-image:linear-gradient(#0b0b0d_1px,transparent_1px),linear-gradient(90deg,#0b0b0d_1px,transparent_1px)] [background-size:32px_32px] opacity-20" />
         <svg viewBox="0 0 520 280" className="absolute inset-0 h-full w-full" aria-hidden="true">
           <path d="M56 194C116 96 204 78 274 122C342 164 394 154 464 70" fill="none" stroke="currentColor" strokeWidth="3" />
           <path d="M96 210h314" stroke="currentColor" strokeWidth="2" opacity="0.35" />
@@ -47,8 +47,8 @@ export function ServiceVisual({ index }: ServiceVisualProps) {
 
   if (index === 2) {
     return (
-      <div className="relative h-64 overflow-hidden bg-ink text-white">
-        <div className="absolute inset-0 [background-image:radial-gradient(#ffffff_1px,transparent_1px)] [background-size:18px_18px] opacity-30" />
+      <div className="relative h-64 overflow-hidden bg-white text-ink">
+        <div className="absolute inset-0 [background-image:radial-gradient(#0b0b0d_1px,transparent_1px)] [background-size:18px_18px] opacity-20" />
         <svg viewBox="0 0 520 280" className="absolute inset-0 h-full w-full" aria-hidden="true">
           <path d="M86 214V86h88v128M224 214V48h96v166M370 214v-74h58v74" fill="none" stroke="currentColor" strokeWidth="3" />
           <path d="M72 222h376" stroke="currentColor" strokeWidth="2" opacity="0.4" />
@@ -63,8 +63,8 @@ export function ServiceVisual({ index }: ServiceVisualProps) {
   }
 
   return (
-    <div className="relative h-64 overflow-hidden bg-ink text-white">
-      <div className="absolute inset-0 [background-image:linear-gradient(135deg,#ffffff_1px,transparent_1px)] [background-size:20px_20px] opacity-20" />
+    <div className="relative h-64 overflow-hidden bg-white text-ink">
+      <div className="absolute inset-0 [background-image:linear-gradient(135deg,#0b0b0d_1px,transparent_1px)] [background-size:20px_20px] opacity-[0.14]" />
       <svg viewBox="0 0 520 280" className="absolute inset-0 h-full w-full" aria-hidden="true">
         <path d="M90 84h132v84H90zM300 74h118v96H300z" fill="none" stroke="currentColor" strokeWidth="3" />
         <path d="M134 206h230M134 206l-34 48M364 206l36 48" stroke="currentColor" strokeWidth="3" />
@@ -81,7 +81,7 @@ export function SeminarVisual({ index }: SeminarVisualProps) {
   if (index === 0) {
     return (
       <div className="relative h-56 overflow-hidden bg-white text-ink">
-        <div className="absolute inset-0 [background-image:linear-gradient(90deg,#17211f_1px,transparent_1px)] [background-size:26px_26px] opacity-20" />
+        <div className="absolute inset-0 [background-image:linear-gradient(90deg,#0b0b0d_1px,transparent_1px)] [background-size:26px_26px] opacity-20" />
         <svg viewBox="0 0 420 240" className="absolute inset-0 h-full w-full" aria-hidden="true">
           <path d="M58 178C104 92 168 74 226 112C280 148 316 132 362 70" fill="none" stroke="currentColor" strokeWidth="3" />
           <circle cx="98" cy="132" r="28" fill="none" stroke="currentColor" strokeWidth="3" />
@@ -95,8 +95,8 @@ export function SeminarVisual({ index }: SeminarVisualProps) {
 
   if (index === 1) {
     return (
-      <div className="relative h-56 overflow-hidden bg-ink text-white">
-        <div className="absolute inset-0 [background-image:linear-gradient(#ffffff_1px,transparent_1px),linear-gradient(90deg,#ffffff_1px,transparent_1px)] [background-size:24px_24px] opacity-[0.18]" />
+      <div className="relative h-56 overflow-hidden bg-white text-ink">
+        <div className="absolute inset-0 [background-image:linear-gradient(#0b0b0d_1px,transparent_1px),linear-gradient(90deg,#0b0b0d_1px,transparent_1px)] [background-size:24px_24px] opacity-[0.16]" />
         <svg viewBox="0 0 420 240" className="absolute inset-0 h-full w-full" aria-hidden="true">
           <path d="M82 170C126 102 164 92 214 122C260 150 300 132 348 84" fill="none" stroke="currentColor" strokeWidth="3" />
           <path d="M92 184h238" stroke="currentColor" strokeWidth="2" opacity="0.4" />
@@ -111,7 +111,7 @@ export function SeminarVisual({ index }: SeminarVisualProps) {
 
   return (
     <div className="relative h-56 overflow-hidden bg-white text-ink">
-      <div className="absolute inset-0 [background-image:radial-gradient(#17211f_1px,transparent_1px)] [background-size:16px_16px] opacity-25" />
+      <div className="absolute inset-0 [background-image:radial-gradient(#0b0b0d_1px,transparent_1px)] [background-size:16px_16px] opacity-25" />
       <svg viewBox="0 0 420 240" className="absolute inset-0 h-full w-full" aria-hidden="true">
         <path d="M86 170h248M126 170V86h66v84M230 170V54h76v116" fill="none" stroke="currentColor" strokeWidth="3" />
         <path d="M110 66C156 38 212 36 254 58C292 78 314 96 356 82" fill="none" stroke="#c76b4c" strokeWidth="4" />

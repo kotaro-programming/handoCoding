@@ -20,7 +20,7 @@ const config: Config = {
         ],
       },
       colors: {
-        ink: "#17211f",
+        ink: "#0b0b0d",
         moss: "#52685d",
         sage: "#dce7df",
         clay: "#c76b4c",
@@ -28,7 +28,7 @@ const config: Config = {
         mist: "#f5f7f4",
       },
       boxShadow: {
-        soft: "0 18px 45px rgba(23, 33, 31, 0.11)",
+        soft: "0 18px 45px rgba(11, 11, 13, 0.11)",
       },
     },
   },
